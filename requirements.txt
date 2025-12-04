@@ -1,0 +1,6 @@
+fastapi
+whisper
+pydub
+noisereduce
+numpy
+scipy
